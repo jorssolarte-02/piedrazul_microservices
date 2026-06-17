@@ -8,7 +8,7 @@ import java.io.OutputStream;
 import java.net.HttpURLConnection;
 import java.net.URI;
 import java.net.URL;
-
+//clase AuthClient
 public class AuthClient {
 
     private static final String BASE_URL = "http://localhost:8081/api";
